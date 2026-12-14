@@ -485,3 +485,4 @@ function onBatch(state: BotState, batch: Batch): OrderInput[] {
 
 await runBot({ onBatch });
 // end of entry
+// patience first, size second, exits always
